@@ -12,7 +12,17 @@ brew tap blvp/tap
 
 | Formula | Description | Status |
 |---------|-------------|--------|
+| `claude-frontmatter-lsp` | LSP server for frontmatter in Claude Code skill, subagent, slash-command and output-style files | Active |
 | `json-ls` | JSON Language Server — schema-driven diagnostics, hover, and completion | **Deprecated** |
+
+### claude-frontmatter-lsp
+
+```sh
+brew install blvp/tap/claude-frontmatter-lsp
+```
+
+Prebuilt binaries for macOS and Linux (arm64 and x86_64). See the
+[project README](https://github.com/blvp/claude-frontmatter-lsp#readme) for editor setup.
 
 ### json-ls — deprecated
 
