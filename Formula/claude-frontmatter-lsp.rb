@@ -5,23 +5,23 @@ class ClaudeFrontmatterLsp < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/blvp/claude-frontmatter-lsp/releases/download/v0.1.0/claude-frontmatter-lsp-0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "9e3414937fd82305995723518a055cdf52243ee2b3c0db8bbae134e21975da1f"
+      url "https://github.com/blvp/claude-frontmatter-lsp/releases/download/v0.2.0/claude-frontmatter-lsp-0.2.0-aarch64-apple-darwin.tar.gz"
+      sha256 "f29262f472f32f7a7d533c10a5ed2de345ac8d7186ece0141ad8600c6f52b4af"
     end
     on_intel do
-      url "https://github.com/blvp/claude-frontmatter-lsp/releases/download/v0.1.0/claude-frontmatter-lsp-0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "3cb955a830f43190a7b38eb032e3fa31a7cf64abe7ca6be6fa37343eab951c54"
+      url "https://github.com/blvp/claude-frontmatter-lsp/releases/download/v0.2.0/claude-frontmatter-lsp-0.2.0-x86_64-apple-darwin.tar.gz"
+      sha256 "7d296a5ca537677c98e258d0548f24b1fc3c38c40e4152e5cf5610910238bf73"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/blvp/claude-frontmatter-lsp/releases/download/v0.1.0/claude-frontmatter-lsp-0.1.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b3c20d2e77238f89dfcaa9008fb627b180068cf8dd579c0dae073202852277e8"
+      url "https://github.com/blvp/claude-frontmatter-lsp/releases/download/v0.2.0/claude-frontmatter-lsp-0.2.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "874a4fd01dd8e70299956e44275b18e018340c9311418412fb87c74f0e363ef4"
     end
     on_intel do
-      url "https://github.com/blvp/claude-frontmatter-lsp/releases/download/v0.1.0/claude-frontmatter-lsp-0.1.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3513caff657c01bdb306230840826c227c89efce2635e6a04680387391315bd5"
+      url "https://github.com/blvp/claude-frontmatter-lsp/releases/download/v0.2.0/claude-frontmatter-lsp-0.2.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "36113dfb74ce69d0cef169c220acefaf03e95ff44b26ac62f7b73641c9a6b548"
     end
   end
 
